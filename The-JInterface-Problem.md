@@ -1,6 +1,10 @@
-The code below should be contrasted with the two analog examples for Clojang which have been written in its low- and mid-level APIs. To see these, be sure to read the "Usage" section of the project ``README``.
+Prior to the `jiface` and `clojang` libraries, Clojure coders who needed to interact with BEAM (Erlang/LFE/Elixir) nodes needed to use the JInterface library. Even though one's applications had a pretty terrible aesthetic appeal after doing so, the code itself was excruciating: a great deal of fussy, extremely explicit code was required (much more so than in native BEAM applications).
 
-The example below is meant to show the awkwardness of using JInterface from Clojure. Clojure applications built using JInterface get very ugly, very quickly, especially with all the parsing of Erlang data types (JInterface objects).
+There is one Clojure example below that hints and the awkwardness (to realize the true impact, one would have to see a full application developed around JInterface ... and we don't want to do that to you).
+
+The example below should be contrasted with `jiface` and `clojang` [versions of the same](http://clojang.github.io/jiface/current/05-apis.html). The latter especially shines in ease of use and concise expression, rivaling the simplicity of LFE itself. 
+
+Without further ado, raw JInterface usage in Clojure:
 
 ```clojure
 (import '[com.ericsson.otp.erlang
